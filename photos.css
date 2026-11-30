@@ -15,6 +15,9 @@ body {
   display: grid;
   grid-template-rows: auto 1fr auto auto;
   min-height: 100vh;
+
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
 }
 
 /* Header */

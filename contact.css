@@ -8,6 +8,9 @@ body {
   display: grid;
   grid-template-rows: auto 1fr auto auto;
   min-height: 100vh;
+
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
 }
 .site-header {
   display: grid;
@@ -74,6 +77,7 @@ body {
 .contact-form button {
   justify-self: center;
   padding: 0.5em;
+  /* border-radius: 8px; */
 }
 
 /* Information section */
