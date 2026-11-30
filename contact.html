@@ -41,7 +41,13 @@
           <input type="email" id="email" name="email" required />
 
           <label for="telephone">Téléphone :</label>
-          <input type="tel" id="telephone" name="telephone" />
+          <input
+            type="tel"
+            id="telephone"
+            name="telephone"
+            pattern="[0-9]{10}"
+            required
+          />
 
           <label for="sujet">Sujet :</label>
           <input type="text" id="sujet" name="sujet" required />
