@@ -1,0 +1,182 @@
+/* CSS Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  display: grid;
+  grid-template-rows: auto 1fr auto auto;
+  min-height: 100vh;
+}
+.site-header {
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 1rem;
+  padding: 1.5rem;
+  text-align: center;
+  color: red;
+}
+
+/* Navigation */
+.navbar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  list-style: none;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: inherit;
+  padding: 8px 12px;
+}
+
+.navbar a:hover {
+  color: #a64040;
+  background-color: rgb(50, 136, 211);
+  border-radius: 10px;
+}
+
+/* Main */
+.main-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  padding: 2rem;
+  align-content: start;
+}
+
+/* Contact section */
+.contact-section {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+/* Section title */
+.section-title {
+  text-align: center;
+}
+
+/* Contact form */
+.contact-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+
+  width: 100%;
+  max-width: 700px;
+  justify-self: center;
+}
+
+/* Form button */
+.contact-form button {
+  justify-self: center;
+  padding: 0.5em;
+}
+
+/* Information section */
+.info-section {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.contact-info {
+  text-align: center;
+  font-style: normal;
+}
+
+/* Back to top */
+.back-to-top {
+  padding: 1rem;
+  text-align: center;
+}
+
+/* Footer */
+.site-footer {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding: 1.5rem;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  text-align: center;
+  list-style: none;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #a64040;
+}
+
+.copyright-text {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+/* Background */
+body {
+  background-image: url("media/espace.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .navbar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .main-content {
+    padding: 1.5rem;
+  }
+
+  .contact-form {
+    max-width: 600px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .site-header {
+    padding: 1rem;
+  }
+
+  .navbar {
+    grid-template-columns: 1fr;
+  }
+
+  .main-content {
+    padding: 1rem;
+  }
+
+  .contact-section,
+  .info-section {
+    gap: 1rem;
+  }
+
+  .contact-form {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+  }
+
+  .site-footer {
+    padding: 1rem;
+  }
+
+  .footer-links {
+    grid-template-columns: 1fr;
+  }
+}
